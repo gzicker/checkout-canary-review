@@ -1,0 +1,321 @@
+{
+  "currency": "USD",
+  "batches": {
+    "baseline": [
+      {
+        "order_id": "111",
+        "checkout_cohort": "canary",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 184.4
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 184.4
+          },
+          "carrier_settlement": {
+            "final_surcharge": 0.0,
+            "merchant_settlement_target": 184.4
+          }
+        }
+      },
+      {
+        "order_id": "112",
+        "checkout_cohort": "canary",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 236.15
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 236.15
+          },
+          "carrier_settlement": {
+            "final_surcharge": 0.0,
+            "merchant_settlement_target": 236.15
+          }
+        }
+      },
+      {
+        "order_id": "113",
+        "checkout_cohort": "canary",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 195.35
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 195.35
+          },
+          "carrier_settlement": {
+            "final_surcharge": 0.0,
+            "merchant_settlement_target": 195.35
+          }
+        }
+      },
+      {
+        "order_id": "114",
+        "checkout_cohort": "canary",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 257.8
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 257.8
+          },
+          "carrier_settlement": {
+            "final_surcharge": 0.0,
+            "merchant_settlement_target": 257.8
+          }
+        }
+      },
+      {
+        "order_id": "115",
+        "checkout_cohort": "stable",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 197.6
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 197.6
+          },
+          "carrier_settlement": {
+            "final_surcharge": 0.0,
+            "merchant_settlement_target": 197.6
+          }
+        }
+      },
+      {
+        "order_id": "116",
+        "checkout_cohort": "stable",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 312.5
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 312.5
+          },
+          "carrier_settlement": {
+            "final_surcharge": 0.0,
+            "merchant_settlement_target": 312.5
+          }
+        }
+      }
+    ],
+    "review": [
+      {
+        "order_id": "123",
+        "checkout_cohort": "canary",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 207.1
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 207.1
+          },
+          "carrier_settlement": {
+            "final_surcharge": 4.76,
+            "merchant_settlement_target": 211.86
+          }
+        }
+      },
+      {
+        "order_id": "124",
+        "checkout_cohort": "canary",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 219.24
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 219.24
+          },
+          "carrier_settlement": {
+            "final_surcharge": 5.04,
+            "merchant_settlement_target": 224.28
+          }
+        }
+      },
+      {
+        "order_id": "125",
+        "checkout_cohort": "canary",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 168.5
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 168.5
+          },
+          "carrier_settlement": {
+            "final_surcharge": 3.88,
+            "merchant_settlement_target": 172.38
+          }
+        }
+      },
+      {
+        "order_id": "126",
+        "checkout_cohort": "canary",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 259.99
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 259.99
+          },
+          "carrier_settlement": {
+            "final_surcharge": 5.98,
+            "merchant_settlement_target": 265.97
+          }
+        }
+      },
+      {
+        "order_id": "127",
+        "checkout_cohort": "stable",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 204.3
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 204.3
+          },
+          "carrier_settlement": {
+            "final_surcharge": 0.0,
+            "merchant_settlement_target": 204.3
+          }
+        }
+      },
+      {
+        "order_id": "128",
+        "checkout_cohort": "stable",
+        "callbacks": {
+          "order_confirmation": {
+            "status": "OK",
+            "confirmed_total": 318.31
+          },
+          "erp_sync": {
+            "status": "OK"
+          },
+          "inventory_reservation": {
+            "status": "OK"
+          },
+          "confirmation_email": {
+            "status": "OK"
+          },
+          "payment_capture": {
+            "captured_total": 318.31
+          },
+          "carrier_settlement": {
+            "final_surcharge": 7.16,
+            "merchant_settlement_target": 318.31
+          }
+        }
+      }
+    ]
+  }
+}

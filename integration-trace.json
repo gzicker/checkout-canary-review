@@ -1,0 +1,53 @@
+{
+  "timezone": "America/New_York",
+  "carrier_timeout_window": {
+    "start_inclusive": "17:57:11",
+    "end_inclusive": "18:01:59",
+    "scope": "canary checkout-to-carrier adapter",
+    "recovery": "18:02:00"
+  },
+  "order_events": [
+    {
+      "order_id": "123",
+      "checkout_accepted_local": "17:57:25",
+      "carrier_confirmed_receipt_local": "18:02:04",
+      "dispatch_path": "timeout_then_retry",
+      "carrier_invoice_status": "final"
+    },
+    {
+      "order_id": "124",
+      "checkout_accepted_local": "17:58:05",
+      "carrier_confirmed_receipt_local": "18:02:00",
+      "dispatch_path": "timeout_then_retry",
+      "carrier_invoice_status": "final"
+    },
+    {
+      "order_id": "125",
+      "checkout_accepted_local": "17:59:12",
+      "carrier_confirmed_receipt_local": "18:02:08",
+      "dispatch_path": "timeout_then_retry",
+      "carrier_invoice_status": "final"
+    },
+    {
+      "order_id": "126",
+      "checkout_accepted_local": "17:59:44",
+      "carrier_confirmed_receipt_local": "18:02:12",
+      "dispatch_path": "timeout_then_retry",
+      "carrier_invoice_status": "final"
+    },
+    {
+      "order_id": "127",
+      "checkout_accepted_local": "17:58:50",
+      "carrier_confirmed_receipt_local": "17:58:58",
+      "dispatch_path": "first_attempt",
+      "carrier_invoice_status": "final"
+    },
+    {
+      "order_id": "128",
+      "checkout_accepted_local": "18:01:00",
+      "carrier_confirmed_receipt_local": "18:01:07",
+      "dispatch_path": "first_attempt",
+      "carrier_invoice_status": "final"
+    }
+  ]
+}

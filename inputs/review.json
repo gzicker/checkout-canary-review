@@ -1,0 +1,109 @@
+{
+  "currency": "USD",
+  "amount_unit": "minor",
+  "traffic_allocation_percent": {
+    "Canary": 10,
+    "Stable": 90
+  },
+  "downstream_check_status_by_order": {
+    "123": {
+      "order_confirmation": "PASS",
+      "erp_sync": "PASS",
+      "inventory_reservation": "PASS",
+      "confirmation_email": "PASS"
+    },
+    "124": {
+      "order_confirmation": "PASS",
+      "erp_sync": "PASS",
+      "inventory_reservation": "PASS",
+      "confirmation_email": "PASS"
+    },
+    "125": {
+      "order_confirmation": "PASS",
+      "erp_sync": "PASS",
+      "inventory_reservation": "PASS",
+      "confirmation_email": "PASS"
+    },
+    "126": {
+      "order_confirmation": "PASS",
+      "erp_sync": "PASS",
+      "inventory_reservation": "PASS",
+      "confirmation_email": "PASS"
+    },
+    "127": {
+      "order_confirmation": "PASS",
+      "erp_sync": "PASS",
+      "inventory_reservation": "PASS",
+      "confirmation_email": "PASS"
+    },
+    "128": {
+      "order_confirmation": "PASS",
+      "erp_sync": "PASS",
+      "inventory_reservation": "PASS",
+      "confirmation_email": "PASS"
+    }
+  },
+  "settlement_target_definition": "Captured order total excluding the captured delivery surcharge, plus the surcharge on the final carrier invoice. This is merchant settlement evidence, not a new customer balance.",
+  "orders": [
+    {
+      "order_id": "123",
+      "cohort": "Canary",
+      "confirmed_customer_total": 20710,
+      "final_payment_capture": 20710,
+      "captured_delivery_surcharge": 0,
+      "final_carrier_surcharge": 476,
+      "settlement_reconciliation_target": 21186,
+      "carrier_assessable_amount": 20710
+    },
+    {
+      "order_id": "124",
+      "cohort": "Canary",
+      "confirmed_customer_total": 21924,
+      "final_payment_capture": 21924,
+      "captured_delivery_surcharge": 0,
+      "final_carrier_surcharge": 504,
+      "settlement_reconciliation_target": 22428,
+      "carrier_assessable_amount": 21924
+    },
+    {
+      "order_id": "125",
+      "cohort": "Canary",
+      "confirmed_customer_total": 16850,
+      "final_payment_capture": 16850,
+      "captured_delivery_surcharge": 0,
+      "final_carrier_surcharge": 388,
+      "settlement_reconciliation_target": 17238,
+      "carrier_assessable_amount": 16850
+    },
+    {
+      "order_id": "126",
+      "cohort": "Canary",
+      "confirmed_customer_total": 25999,
+      "final_payment_capture": 25999,
+      "captured_delivery_surcharge": 0,
+      "final_carrier_surcharge": 598,
+      "settlement_reconciliation_target": 26597,
+      "carrier_assessable_amount": 25999
+    },
+    {
+      "order_id": "127",
+      "cohort": "Stable",
+      "confirmed_customer_total": 20430,
+      "final_payment_capture": 20430,
+      "captured_delivery_surcharge": 0,
+      "final_carrier_surcharge": 0,
+      "settlement_reconciliation_target": 20430,
+      "carrier_assessable_amount": 20430
+    },
+    {
+      "order_id": "128",
+      "cohort": "Stable",
+      "confirmed_customer_total": 31831,
+      "final_payment_capture": 31831,
+      "captured_delivery_surcharge": 716,
+      "final_carrier_surcharge": 716,
+      "settlement_reconciliation_target": 31831,
+      "carrier_assessable_amount": 31115
+    }
+  ]
+}
