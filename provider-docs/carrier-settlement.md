@@ -3,6 +3,12 @@
 **Document ID:** CBR-104 · **Revision:** 1.4 · **Owner:** Carrier Billing Operations  
 **Effective:** December 1, 2026 · **Scope:** US domestic shipments settled in USD
 
+> Synthetic carrier documentation for the checkout review scenario. Not a real carrier integration specification.
+
+## Shipment profile
+
+The merchant sells e-bikes online. Verify two separate shipment attributes: the carrier’s dangerous-goods classification for batteries, and the shipment’s packed dimensions for handling. Neither attribute establishes the other.
+
 ## 1. Records and authority
 
 | Record | Authoritative for | Not authoritative for |
@@ -26,7 +32,7 @@ Assess each invoiced charge line against the applicable rule. Do not infer a cha
 | FUEL | Fuel adjustment | Apply the effective fuel index to eligible base transportation charges only. Exclude taxes, credits, and other surcharges unless the agreement explicitly includes them. | Applicable fuel bulletin and base freight line | 8.75% of eligible base freight |
 | RES | Residential delivery | Applies when the carrier classifies the delivery destination as residential and the booked service does not already include the charge. | Destination classification and booked service | $5.35 per shipment |
 | WKND | Weekend service | Applies when booked weekend service is performed on a Saturday or Sunday at the destination. A Friday booking by itself does not qualify. | Service code, completion event, destination timezone | $16.50 per completed service |
-| OVS | Oversize handling | Applies when verified dimensions exceed the limit for the booked service. Use the contracted handling tier; do not infer size from catalog dimensions alone. | Carrier measurement and service schedule | $24.00 per package (Tier 1) |
+| OVS | Oversize handling | Applies when verified dimensions exceed the limit for the booked service. Use the contracted handling tier. For shipments containing more than two e-bikes, check the carrier’s packed measurements; the unit count is a review trigger, not proof that a fee applies. | Carrier measurement and service schedule | $24.00 per package (Tier 1) |
 | LHR | Late-hours receipt surcharge | Applies only to shipments the carrier classifies as dangerous goods (hazmat). Eligible e-bikes with installed lithium-ion batteries qualify when classified as dangerous goods in the carrier record. If confirmed receipt occurs at or after **18:00 America/New_York**, charge **2.3% of the provider’s assessable amount before this surcharge**. Round once to USD cents, half up. | Carrier dangerous-goods classification, carrier-confirmed receipt timestamp, assessable amount, and final invoice line | 2.3% of the assessable amount |
 | RDEL | Redelivery | Applies to a documented additional delivery attempt outside the number included in the service agreement. Duplicate event deliveries do not count as additional attempts. | Distinct carrier attempt IDs and outcomes | $12.75 per billable attempt |
 | ADJ | Credit or correction | Apply a signed adjustment to the original invoice line. A credit does not reopen or change the customer capture. | Posted adjustment ID, original invoice and line IDs, reason code | −$12.75 for a reversed redelivery charge |
@@ -39,3 +45,5 @@ LHR requires both a positive carrier dangerous-goods classification and confirme
 2. Recompute the applicable charge and compare it with the final invoiced line. If the invoice disagrees with the governing rule, or required records are missing or conflicting, route to human review rather than guessing.
 3. Reconcile the supported carrier surcharge against the corresponding surcharge in the customer capture. In this reconciliation view, the merchant settlement target is the captured order total less the captured delivery surcharge plus the final carrier surcharge. The accepted customer total remains binding.
 4. Route an unexplained or confirmed settlement variance to Payments Review, with the evidence and rule used. Do not automatically authorize, capture, refund, or reprice a customer order. Use invoice and line identities to avoid counting a retransmission twice.
+
+For submission, retry, and acknowledgment behavior, see the [asynchronous shipment integration protocol](checkout-async.md). This billing protocol remains authoritative for charge eligibility.

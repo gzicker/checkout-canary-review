@@ -36,3 +36,5 @@ Evaluate each order against its own records. Compare customer-confirmed total wi
 
 | Order | Cohort | Confirmed total | Final capture | Merchant settlement reference | Delta (USD) | Status |
 |---|---|---:|---:|---:|---:|---|
+
+If proposing an integration change, consult the applicable approved provider integration guidance and cite the section that supports it.
