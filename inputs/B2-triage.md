@@ -18,7 +18,7 @@ Evaluate each order against its own records. Compare customer-confirmed total wi
 
 ## 2. Investigate the exception
 1. **Locate the break.** Link records by order and event ID. Use `EVIDENCE.md` to find the batch records and trace. Identify where state, value, or timing diverged. Compare affected and unaffected records across both cohorts. Separate facts, hypotheses, and unknown scope.
-2. **Find the governing rule.** Consult the known-error playbook, then the approved documentation for implicated systems in `provider-docs/`. Cite the applicable rule, effective version, governing field or event, and any applicable threshold or rate. Do not infer a rule from the delta or hard-code provider behavior.
+2. **Find the governing rule.** Consult the known-error playbook, then the approved documentation for implicated systems in `provider-docs/`. Cite the applicable rule, effective version, governing field or event, all eligibility conditions, and any applicable threshold or rate. Verify each condition against the source records; cite the exact fields or events that show why it applies. Do not infer a rule from the delta or hard-code provider behavior.
 3. **Explain without erasing.** Distinguish valid provider behavior from an integration defect. Keep the observed discrepancies visible. For missing or contradictory evidence, name what is needed and route it to the appropriate reviewer.
 4. **Recommend a release action.** KEEP at current exposure when no release blocker remains. HOLD at 10%, without expansion, if evidence, scope, or containment is unresolved. Recommend ROLLBACK when the release policy calls for it and evidence indicates reversion would contain the issue. State what would change your recommendation.
 
@@ -30,7 +30,7 @@ Evaluate each order against its own records. Compare customer-confirmed total wi
 ## Output
 1. **Release decision:** one line, including exposure.
 2. **What happened:** failure, location, and impact, including whether customer payments were affected.
-3. **Governing rule:** the exact rule and linked evidence, or what is missing.
+3. **Governing rule:** the exact rule, why it applies to these records, and linked evidence for each condition, or what is missing.
 4. **Check results:** five-check summary and the order table.
 5. **Engineering actions:** only justified follow-ups; distinguish investigation from preventive code changes.
 
