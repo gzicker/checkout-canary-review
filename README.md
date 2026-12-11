@@ -22,6 +22,16 @@ An e-bike retailer has deployed a new checkout to 10% of traffic. This Codex wor
 
 A1 and B1 have identical workflow instructions and differ only in the batch line. B2 keeps the B1 input fixed and adds an evidence-driven exception branch. The prompts contain the workflows. Files supply records, rules, and implementation evidence.
 
+## Run a repeat review with the project skill
+
+For independent use after the walkthrough, open a new Codex chat in the repository and enter:
+
+```text
+$checkout-release-review Run B2 for the review batch.
+```
+
+The [project skill](.agents/skills/checkout-release-review/SKILL.md) points Codex to the same workflow and evidence. It does not replace the visible prompts in the walkthrough. No connector, API key, or live provider is needed. If your client does not surface the skill, use the full B2 prompt above.
+
 ## Inspect the evidence
 
 - [Raw order callbacks](inputs/checkout-orders.json): cohort, four downstream callbacks, customer total and capture, and merchant settlement reference.
