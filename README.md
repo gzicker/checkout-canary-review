@@ -27,10 +27,10 @@ A1 and B1 have identical workflow instructions and differ only in the batch line
 For independent use after the walkthrough, open a new Codex chat in the repository and enter:
 
 ```text
-$checkout-release-review Run B2 for the review batch.
+$checkout-release-review Run the review batch.
 ```
 
-The [project skill](.agents/skills/checkout-release-review/SKILL.md) points Codex to the same workflow and evidence. It does not replace the visible prompts in the walkthrough. No connector, API key, or live provider is needed. If your client does not surface the skill, use the full B2 prompt above.
+The [project skill](.agents/skills/checkout-release-review/SKILL.md) contains the full exception-triage workflow and reads the repository evidence directly. It does not load a separate prompt file. It does not replace the visible prompts in the walkthrough. No connector, API key, or live provider is needed. If your client does not surface the skill, use the full B2 prompt above.
 
 ## Inspect the evidence
 
